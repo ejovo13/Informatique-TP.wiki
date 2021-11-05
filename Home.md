@@ -1,5 +1,5 @@
 # Ejovo_Matrix
-```{C}
+```C
 Matrix *m1 = Matrix_new(10, 10) // Allocate a 10 x 10 matrix with all elements set to 0
 Matrix *m2 = Matrix_rand(5, 13) // Create a 5 x 13 matrix with random integers between 0 and 100
 
